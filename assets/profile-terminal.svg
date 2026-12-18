@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 290" width="1080" height="290" role="img" aria-label="MadBoy11 terminal profile card">
+  <defs>
+    <clipPath id="termClip">
+      <rect width="1080" height="290" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; font-size: 15px; }
+      .line { opacity: 1; }
+      .cursor { opacity: 1; }
+      @media (prefers-reduced-motion: no-preference) {
+        .l1 { animation: reveal 8s ease-out infinite; animation-delay: 0s; }
+        .l2 { animation: reveal 8s ease-out infinite; animation-delay: 0.4s; }
+        .l3 { animation: reveal 8s ease-out infinite; animation-delay: 0.9s; }
+        .l4 { animation: reveal 8s ease-out infinite; animation-delay: 1.4s; }
+        .cursor { animation: blink 1.05s steps(2, start) infinite; }
+      }
+      @keyframes reveal {
+        0%, 100% { opacity: 1; }
+        2% { opacity: 0.35; }
+        12% { opacity: 1; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect width="1080" height="290" fill="#0C0B0B"/>
+    <rect width="1080" height="44" fill="#171413"/>
+    <line x1="0" y1="44" x2="1080" y2="44" stroke="#26211F" stroke-width="1"/>
+
+    <!-- Window buttons -->
+    <circle cx="26" cy="22" r="6" fill="#DF6159"/>
+    <circle cx="48" cy="22" r="6" fill="#E6A23C"/>
+    <circle cx="70" cy="22" r="6" fill="#48B884"/>
+    <text x="540" y="27" text-anchor="middle" class="mono" font-size="13" fill="#8C837B">madboy11@foundry — ~/profile</text>
+
+    <!-- Terminal lines -->
+    <g class="line l1">
+      <text x="34" y="84" class="mono">
+        <tspan fill="#EA622C">$</tspan><tspan dx="10" fill="#EFEAE4">whoami</tspan>
+      </text>
+      <text x="34" y="108" class="mono" fill="#B8AEA6">
+        Vansh Patel (MadBoy11) · Game developer, AI dashboard builder &amp; OSS tinkerer
+      </text>
+    </g>
+
+    <g class="line l2">
+      <text x="34" y="144" class="mono">
+        <tspan fill="#EA622C">$</tspan><tspan dx="10" fill="#EFEAE4">cat ~/stack.yml</tspan>
+      </text>
+      <text x="34" y="168" class="mono">
+        <tspan fill="#6CD09E">games</tspan><tspan fill="#8C837B">:</tspan><tspan x="128" fill="#EFEAE4">Godot · GDScript · Aseprite · Blender · Audacity</tspan>
+      </text>
+      <text x="34" y="192" class="mono">
+        <tspan fill="#6CD09E">tools</tspan><tspan fill="#8C837B">:</tspan><tspan x="128" fill="#EFEAE4">Python 3.11+ · TypeScript · C/C# · Kotlin · SQLite · Cloudflare</tspan>
+      </text>
+    </g>
+
+    <g class="line l3">
+      <text x="34" y="228" class="mono">
+        <tspan fill="#EA622C">$</tspan><tspan dx="10" fill="#EFEAE4">status --live</tspan>
+      </text>
+      <text x="34" y="252" class="mono">
+        <tspan fill="#6CD09E">[ok]</tspan><tspan dx="10" fill="#B8AEA6">Shipping Hell&apos;sGate · Apache-2.0 · Discord community online</tspan>
+      </text>
+    </g>
+
+    <g class="line l4">
+      <text x="34" y="274" class="mono" fill="#EA622C">$</text>
+      <rect class="cursor" x="50" y="261" width="10" height="16" rx="1" fill="#EA622C"/>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1079" height="289" rx="13.5" fill="none" stroke="#26211F" stroke-width="1"/>
+  </g>
+</svg>

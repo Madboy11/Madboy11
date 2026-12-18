@@ -1,39 +1,76 @@
-# 💫About Me :
-# 👋 Hi, I'm Mad Boy  
+<div align="center">
 
-🎮 Game Developer | Programmer | Open Source Enthusiast  
+<img src="assets/profile-hero.svg" alt="MadBoy11 — Vansh Patel: Indie Games, AI Dashboards, and Open-Source Tools" width="100%" />
 
-I'm passionate about game development and love bringing ideas to life with code, art, and sound. I primarily work with Godot Engine, crafting games with GDScript, and designing assets with Aseprite and Audiosity.  
+<p><strong>Vansh Patel</strong> &middot; <em>Indie games, AI dashboards, and zero-bloat local developer tools.</em></p>
 
-🔭 What I Do  
-- Develop games using Godot Engine 
-- Code in GDScript, C, C#, JavaScript, HTML, and CSS  
-- Create pixel art and animations with Aseprite  
-- Design and implement game audio using Audiosity  
-- Explore game mechanics, physics, and optimization  
+[![GitHub Followers](https://img.shields.io/github/followers/Madboy11?label=Followers&style=for-the-badge&color=191716&labelColor=0C0B0B)](https://github.com/Madboy11?tab=followers)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-191716?style=for-the-badge&logo=discord&logoColor=EFEAE4)](https://discord.gg/Rteh3WXXph)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Madboy11-EA622C?style=for-the-badge&logo=buy-me-a-coffee&logoColor=EFEAE4)](https://buymeacoffee.com/Madboy11)
+[![Instagram](https://img.shields.io/badge/Instagram-vanshh__patel.11-191716?style=for-the-badge&logo=instagram&logoColor=EFEAE4)](https://www.instagram.com/vanshh_patel.11/)
 
-🛠️ Tech & Tools I Use  
-- Game Engines: Godot  
-- Languages: GDScript, C, C#, JavaScript, HTML, CSS  
-- Art & Animation: Aseprite  
-- Audio Tools: Audiosity  
-- Version Control:  Git & GitHub  
+</div>
 
-Check out my repositories for cool game projects and feel free to collaborate! 🚀🎮  
+<br />
 
-
-## 🌐Socials
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/coder_vansh) 
-
-# 💻Tech Stack
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-# 📊GitHub Stats :
-![](https://github-readme-stats.vercel.app/api?username=Madboy11&theme=blue-green&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Madboy11&theme=blue-green&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Madboy11&theme=blue-green&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
-### ✍️Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=gruvbox)
+<img src="assets/profile-terminal.svg" alt="Animated terminal summarizing MadBoy11's stack, games, and active focus" width="100%" />
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Madboy11&icon=6&color=2)](https://visitcount.itsvg.in)
+
+## Featured Build — Hell'sGate
+
+**Hell'sGate** (`hellsgate`) is a cross-platform, local-first command center built in pure Python `>=3.11` with zero third-party PyPI runtime dependencies — unifying a Study & AI Pathway studio, **276 OS-detected commands + 144 app playbooks**, isolated multi-account AI CLI orchestration, OS-keyring API routing, Obsidian/Markdown knowledge vaults, and a sandboxed `python -I` Community Plugin Store (**Apache-2.0**).
+
+- **Website & Store:** [`madboy11.github.io/Hells-Gate`](https://madboy11.github.io/Hells-Gate/) *(live once public)*
+- **Community:** [Join the Hell'sGate Discord](https://discord.gg/Rteh3WXXph)
+- **Support:** [Buy Me a Coffee](https://buymeacoffee.com/Madboy11)
+
+---
+
+## Live Activity & Telemetry
+
+<img src="assets/github-stats.svg" alt="Self-hosted live GitHub public telemetry card for Madboy11" width="100%" />
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
+  <img alt="Animated GitHub contribution snake for Madboy11" src="assets/snake-dark.svg" width="100%" />
+</picture>
+
+<div align="center"><sub>Auto-refreshed daily by GitHub Actions — zero broken third-party stat widgets.</sub></div>
+
+---
+
+## Selected Public Repositories
+
+| Project | Stack | Focus |
+|---|---|---|
+| [`Herald-Lead-Gen`](https://github.com/Madboy11/Herald-Lead-Gen) | `TypeScript` | Automated lead generation & workflow tooling |
+| [`agency-agents-remapping-`](https://github.com/Madboy11/agency-agents-remapping-) | `Shell` | Specialized AI agent persona & process collection |
+| [`PU-Quiz-Web-app`](https://github.com/Madboy11/PU-Quiz-Web-app) | `HTML` | Interactive quiz web app for assessing student progress |
+| [`Google-Hackathon-Project`](https://github.com/Madboy11/Google-Hackathon-Project) | `TypeScript` | Hackathon web build & rapid prototyping |
+| [`Print2Door`](https://github.com/Madboy11/Print2Door) | `HTML` | Softcopy-to-hardcopy delivery web concept |
+| [`fun-with-python`](https://github.com/Madboy11/fun-with-python) | `Python` | Python experiments & playful coding builds |
+
+---
+
+<details>
+<summary><b>Toolbox &amp; Creative Stack</b></summary>
+
+<br />
+
+| Area | Tools &amp; Technologies |
+|---|---|
+| **Game Development** | Godot Engine · GDScript · Aseprite · Blender · Audacity |
+| **Languages** | Python `3.11+` · TypeScript · JavaScript · Kotlin · C · C# · HTML5 · CSS3 |
+| **Systems &amp; Cloud** | Linux (Wayland / Hyprland) · SQLite · Cloudflare Workers · Git &amp; GitHub Actions |
+
+</details>
+
+<br />
+
+<div align="center">
+  <sub>Made with discipline by <strong>Vansh Patel (MadBoy11)</strong> &middot; <a href="https://discord.gg/Rteh3WXXph">Discord</a> &middot; <a href="https://buymeacoffee.com/Madboy11">Buy Me a Coffee</a> &middot; <a href="https://www.instagram.com/vanshh_patel.11/">Instagram</a></sub>
+</div>
