@@ -53,7 +53,7 @@
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/Madboy11/Google-Hackathon-Project"><img src="assets/repo-3.svg" alt="Google-Hackathon-Project repository card" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Madboy11/Summer-Camp"><img src="assets/repo-4.svg" alt="Summer-Camp repository card" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Madboy11/Print2Door"><img src="assets/repo-4.svg" alt="Print2Door repository card" width="100%" /></a></td>
   </tr>
 </table>
 <!-- TOP-REPOS:END -->
@@ -69,11 +69,7 @@
 | [`PU-Quiz-Web-app`](https://github.com/Madboy11/PU-Quiz-Web-app) | `HTML` | 1 | 2Y Ago | [Live](https://madboy11.github.io/PU-Quiz-Web-app/) |
 | [`Herald-Lead-Gen`](https://github.com/Madboy11/Herald-Lead-Gen) | `TypeScript` | 0 | Today | — |
 | [`Google-Hackathon-Project`](https://github.com/Madboy11/Google-Hackathon-Project) | `TypeScript` | 0 | 7Mo Ago | [Live](https://google-hackathon-project.vercel.app) |
-| [`Summer-Camp`](https://github.com/Madboy11/Summer-Camp) | `HTML` | 0 | 7Mo Ago | [Live](https://madboy11.github.io/Summer-Camp/) |
-| [`Click-counter`](https://github.com/Madboy11/Click-counter) | `HTML` | 0 | 1Y Ago | [Live](https://madboy11.github.io/Click-counter/) |
 | [`Print2Door`](https://github.com/Madboy11/Print2Door) | `HTML` | 0 | 1Y Ago | [Live](https://madboy11.github.io/Print2Door/) |
-| [`Portfolio`](https://github.com/Madboy11/Portfolio) | `CSS` | 0 | 1Y Ago | [Live](https://madboy11.github.io/Portfolio/) |
-| [`fun-with-python`](https://github.com/Madboy11/fun-with-python) | `Python` | 0 | 2Y Ago | — |
 <!-- ALL-REPOS:END -->
 
 </details>
