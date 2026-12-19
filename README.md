@@ -43,16 +43,40 @@
 
 ---
 
-## Selected Public Repositories
+## Top Public Repositories
 
-| Project | Stack | Focus |
-|---|---|---|
-| [`Herald-Lead-Gen`](https://github.com/Madboy11/Herald-Lead-Gen) | `TypeScript` | Automated lead generation & workflow tooling |
-| [`agency-agents-remapping-`](https://github.com/Madboy11/agency-agents-remapping-) | `Shell` | Specialized AI agent persona & process collection |
-| [`PU-Quiz-Web-app`](https://github.com/Madboy11/PU-Quiz-Web-app) | `HTML` | Interactive quiz web app for assessing student progress |
-| [`Google-Hackathon-Project`](https://github.com/Madboy11/Google-Hackathon-Project) | `TypeScript` | Hackathon web build & rapid prototyping |
-| [`Print2Door`](https://github.com/Madboy11/Print2Door) | `HTML` | Softcopy-to-hardcopy delivery web concept |
-| [`fun-with-python`](https://github.com/Madboy11/fun-with-python) | `Python` | Python experiments & playful coding builds |
+<!-- TOP-REPOS:START -->
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/Madboy11/PU-Quiz-Web-app"><img src="assets/repo-1.svg" alt="PU-Quiz-Web-app repository card" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Madboy11/Herald-Lead-Gen"><img src="assets/repo-2.svg" alt="Herald-Lead-Gen repository card" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Madboy11/Google-Hackathon-Project"><img src="assets/repo-3.svg" alt="Google-Hackathon-Project repository card" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Madboy11/Summer-Camp"><img src="assets/repo-4.svg" alt="Summer-Camp repository card" width="100%" /></a></td>
+  </tr>
+</table>
+<!-- TOP-REPOS:END -->
+
+<details>
+<summary><b>Browse All Public Repositories</b></summary>
+
+<br />
+
+<!-- ALL-REPOS:START -->
+| Repository | Stack | Stars | Updated | Demo |
+|---|---|---:|---|---|
+| [`PU-Quiz-Web-app`](https://github.com/Madboy11/PU-Quiz-Web-app) | `HTML` | 1 | 2Y Ago | [Live](https://madboy11.github.io/PU-Quiz-Web-app/) |
+| [`Herald-Lead-Gen`](https://github.com/Madboy11/Herald-Lead-Gen) | `TypeScript` | 0 | Today | — |
+| [`Google-Hackathon-Project`](https://github.com/Madboy11/Google-Hackathon-Project) | `TypeScript` | 0 | 7Mo Ago | [Live](https://google-hackathon-project.vercel.app) |
+| [`Summer-Camp`](https://github.com/Madboy11/Summer-Camp) | `HTML` | 0 | 7Mo Ago | [Live](https://madboy11.github.io/Summer-Camp/) |
+| [`Click-counter`](https://github.com/Madboy11/Click-counter) | `HTML` | 0 | 1Y Ago | [Live](https://madboy11.github.io/Click-counter/) |
+| [`Print2Door`](https://github.com/Madboy11/Print2Door) | `HTML` | 0 | 1Y Ago | [Live](https://madboy11.github.io/Print2Door/) |
+| [`Portfolio`](https://github.com/Madboy11/Portfolio) | `CSS` | 0 | 1Y Ago | [Live](https://madboy11.github.io/Portfolio/) |
+| [`fun-with-python`](https://github.com/Madboy11/fun-with-python) | `Python` | 0 | 2Y Ago | — |
+<!-- ALL-REPOS:END -->
+
+</details>
 
 ---
 
