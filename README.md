@@ -66,7 +66,7 @@
 <!-- ALL-REPOS:START -->
 | Repository | Stack | Stars | Updated | Demo |
 |---|---|---:|---|---|
-| [`Hells-Gate`](https://github.com/Madboy11/Hells-Gate) | `Python` | 1 | Today | [Live](https://madboy11.github.io/Hells-Gate/) |
+| [`Hells-Gate`](https://github.com/Madboy11/Hells-Gate) | `Python` | 2 | Today | [Live](https://madboy11.github.io/Hells-Gate/) |
 | [`PU-Quiz-Web-app`](https://github.com/Madboy11/PU-Quiz-Web-app) | `HTML` | 1 | 2Y Ago | [Live](https://madboy11.github.io/PU-Quiz-Web-app/) |
 | [`Herald-Lead-Gen`](https://github.com/Madboy11/Herald-Lead-Gen) | `TypeScript` | 0 | Today | — |
 | [`Google-Hackathon-Project`](https://github.com/Madboy11/Google-Hackathon-Project) | `TypeScript` | 0 | 7Mo Ago | [Live](https://google-hackathon-project.vercel.app) |

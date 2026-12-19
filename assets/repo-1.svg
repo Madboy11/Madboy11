@@ -51,7 +51,7 @@
     <circle cx="30" cy="148" r="4.5" fill="#EA622C"/>
     <text x="42" y="152" class="mono" font-size="11.5" fill="#EFEAE4">Python</text>
 
-    <text x="186" y="152" class="mono" font-size="11.5" fill="#B8AEA6">1</text>
+    <text x="186" y="152" class="mono" font-size="11.5" fill="#B8AEA6">2</text>
     <g transform="translate(169,141)" fill="#EA622C">
       <path d="M6 .8l1.55 3.14 3.46.5-2.5 2.44.59 3.45L6 8.7 2.9 10.33l.59-3.45-2.5-2.44 3.46-.5z"/>
     </g>
