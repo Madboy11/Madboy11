@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 172" width="560" height="172" role="img" aria-label="Herald-Lead-Gen repository card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 172" width="560" height="172" role="img" aria-label="PU-Quiz-Web-app repository card">
   <defs>
     <clipPath id="rc2"><rect width="560" height="172" rx="14"/></clipPath>
     <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
@@ -6,14 +6,14 @@
       <stop offset="100%" stop-color="#0E0C0C"/>
     </linearGradient>
     <linearGradient id="gl2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#6CD09E" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#6CD09E" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#6CD09E" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#3A3330" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3A3330" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#3A3330" stop-opacity="0"/>
     </linearGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; }
       .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif; }
-      .dot { fill: #6CD09E; }
+      .dot { fill: #8C837B; }
       .beam { opacity: 0.7; }
       @media (prefers-reduced-motion: no-preference) {
         .dot { animation: blink2 2.6s ease-in-out infinite; animation-delay: 0.45s; }
@@ -31,27 +31,27 @@
   <g clip-path="url(#rc2)">
     <rect width="560" height="172" fill="url(#bg2)"/>
     <!-- Left accent edge & top sweeping gleam -->
-    <rect x="0" y="20" width="3" height="132" fill="#6CD09E"/>
+    <rect x="0" y="20" width="3" height="132" fill="#3A3330"/>
     <rect class="beam" x="0" y="0" width="180" height="2" fill="url(#gl2)"/>
 
     <!-- Header -->
     <text x="24" y="34" class="mono" font-size="10.5" fill="#8C837B" letter-spacing="1.4">02 · REPOSITORY</text>
-    
+    <rect x="446" y="20" width="88" height="22" rx="11" fill="#1F1816" stroke="#EA622C" stroke-width="0.9"/><text x="490" y="35" text-anchor="middle" class="mono" font-size="10" fill="#EA622C" letter-spacing="0.8">LIVE DEMO</text>
 
     <!-- Repo title -->
-    <text x="24" y="61" class="sans" font-size="21" font-weight="600" fill="#EFEAE4">Herald-Lead-Gen</text>
+    <text x="24" y="61" class="sans" font-size="21" font-weight="600" fill="#EFEAE4">PU-Quiz-Web-app</text>
 
     <!-- Description (2 lines max) -->
-    <text x="24" y="86" class="sans" font-size="13.5" fill="#B8AEA6">Public TypeScript repository by Madboy11.</text>
+    <text x="24" y="86" class="sans" font-size="13.5" fill="#B8AEA6">This is my mini project for Department Activity. I</text><text x="24" y="106" class="sans" font-size="13.5" fill="#B8AEA6">made because this can help the teacher to know what...</text>
 
     <!-- Divider -->
     <line x1="24" y1="126" x2="536" y2="126" stroke="#24201E" stroke-width="1"/>
 
     <!-- Footer stats -->
-    <circle cx="30" cy="148" r="4.5" fill="#6CD09E"/>
-    <text x="42" y="152" class="mono" font-size="11.5" fill="#EFEAE4">TypeScript</text>
+    <circle cx="30" cy="148" r="4.5" fill="#EFEAE4"/>
+    <text x="42" y="152" class="mono" font-size="11.5" fill="#EFEAE4">HTML</text>
 
-    <text x="186" y="152" class="mono" font-size="11.5" fill="#B8AEA6">0</text>
+    <text x="186" y="152" class="mono" font-size="11.5" fill="#B8AEA6">1</text>
     <g transform="translate(169,141)" fill="#EA622C">
       <path d="M6 .8l1.55 3.14 3.46.5-2.5 2.44.59 3.45L6 8.7 2.9 10.33l.59-3.45-2.5-2.44 3.46-.5z"/>
     </g>
@@ -63,8 +63,8 @@
       <path d="M3 3.9v1.5c0 1.4 3 1.4 3 2.7M9 3.9v1.5c0 1.4-3 1.4-3 2.7"/>
     </g>
 
-    <circle class="dot" cx="478.8" cy="148" r="3.5"/>
-    <text x="536" y="152" text-anchor="end" class="mono" font-size="10.5" fill="#6CD09E" letter-spacing="1.0">ACTIVE</text>
+    <circle class="dot" cx="442.8" cy="148" r="3.5"/>
+    <text x="536" y="152" text-anchor="end" class="mono" font-size="10.5" fill="#8C837B" letter-spacing="1.0">SYNC 2Y AGO</text>
 
     <!-- Outer frame -->
     <rect x="0.5" y="0.5" width="559" height="171" rx="13.5" fill="none" stroke="#292421" stroke-width="1"/>
