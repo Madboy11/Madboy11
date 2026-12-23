@@ -52,8 +52,8 @@
     <td width="50%"><a href="https://github.com/Madboy11/PU-Quiz-Web-app"><img src="assets/repo-2.svg" alt="PU-Quiz-Web-app repository card" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Madboy11/Herald-Lead-Gen"><img src="assets/repo-3.svg" alt="Herald-Lead-Gen repository card" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Madboy11/Google-Hackathon-Project"><img src="assets/repo-4.svg" alt="Google-Hackathon-Project repository card" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Madboy11/twacha-shareera"><img src="assets/repo-3.svg" alt="twacha-shareera repository card" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Madboy11/Herald-Lead-Gen"><img src="assets/repo-4.svg" alt="Herald-Lead-Gen repository card" width="100%" /></a></td>
   </tr>
 </table>
 <!-- TOP-REPOS:END -->
@@ -66,9 +66,10 @@
 <!-- ALL-REPOS:START -->
 | Repository | Stack | Stars | Updated | Demo |
 |---|---|---:|---|---|
-| [`Hells-Gate`](https://github.com/Madboy11/Hells-Gate) | `Python` | 2 | Today | [Live](https://madboy11.github.io/Hells-Gate/) |
+| [`Hells-Gate`](https://github.com/Madboy11/Hells-Gate) | `Python` | 2 | 1D Ago | [Live](https://madboy11.github.io/Hells-Gate/) |
 | [`PU-Quiz-Web-app`](https://github.com/Madboy11/PU-Quiz-Web-app) | `HTML` | 1 | 2Y Ago | [Live](https://madboy11.github.io/PU-Quiz-Web-app/) |
-| [`Herald-Lead-Gen`](https://github.com/Madboy11/Herald-Lead-Gen) | `TypeScript` | 0 | 3D Ago | — |
+| [`twacha-shareera`](https://github.com/Madboy11/twacha-shareera) | `GDScript` | 0 | Today | — |
+| [`Herald-Lead-Gen`](https://github.com/Madboy11/Herald-Lead-Gen) | `TypeScript` | 0 | 4D Ago | — |
 | [`Google-Hackathon-Project`](https://github.com/Madboy11/Google-Hackathon-Project) | `TypeScript` | 0 | 7Mo Ago | [Live](https://google-hackathon-project.vercel.app) |
 <!-- ALL-REPOS:END -->
 
