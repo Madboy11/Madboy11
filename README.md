@@ -66,11 +66,11 @@
 <!-- ALL-REPOS:START -->
 | Repository | Stack | Stars | Updated | Demo |
 |---|---|---:|---|---|
-| [`Hells-Gate`](https://github.com/Madboy11/Hells-Gate) | `Python` | 2 | 1D Ago | [Live](https://madboy11.github.io/Hells-Gate/) |
+| [`Hells-Gate`](https://github.com/Madboy11/Hells-Gate) | `Python` | 2 | 2D Ago | [Live](https://madboy11.github.io/Hells-Gate/) |
 | [`PU-Quiz-Web-app`](https://github.com/Madboy11/PU-Quiz-Web-app) | `HTML` | 1 | 2Y Ago | [Live](https://madboy11.github.io/PU-Quiz-Web-app/) |
 | [`twacha-shareera`](https://github.com/Madboy11/twacha-shareera) | `GDScript` | 0 | Today | — |
-| [`ar-campus-navigation`](https://github.com/Madboy11/ar-campus-navigation) | `GDScript` | 0 | 6D Ago | — |
-| [`Herald-Lead-Gen`](https://github.com/Madboy11/Herald-Lead-Gen) | `TypeScript` | 0 | 11D Ago | — |
+| [`ar-campus-navigation`](https://github.com/Madboy11/ar-campus-navigation) | `GDScript` | 0 | 7D Ago | — |
+| [`Herald-Lead-Gen`](https://github.com/Madboy11/Herald-Lead-Gen) | `TypeScript` | 0 | 12D Ago | — |
 | [`Google-Hackathon-Project`](https://github.com/Madboy11/Google-Hackathon-Project) | `TypeScript` | 0 | 8Mo Ago | [Live](https://google-hackathon-project.vercel.app) |
 <!-- ALL-REPOS:END -->
 
